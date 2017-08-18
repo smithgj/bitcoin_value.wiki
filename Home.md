@@ -19,7 +19,8 @@ After successful compilation:
        		cmd /k sample.exe    
 		and have the user run run.bat to keep the cmd prompt open when it is done executing    
 2.   add bv_inputs.txt to dist folder    
-3.   copy certifi directory and certifi/cacert.pem to dist folder   
+3.   copy certifi directory and certifi/cacert.pem to dist folder 
+4.   copy C:\Program Files\Python36\DLLs\_socket.pyd to dist folder  
 4.   create readme.txt  file of instructions   
 5.   rename dist file to bitcoin_value     
 
